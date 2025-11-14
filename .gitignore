@@ -1,0 +1,48 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editors / IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# Build / dist
+dist/
+build/
+*.egg-info/
+
+# Caches
+.pytest_cache/
+.mypy_cache/
+.ropeproject/
+
+# Auth / Secrets (DO NOT COMMIT)
+browser.json
+config.py
+.env
+secrets.*
+*.key
+*.pem
+
+# Local logs
+*.log
+sync.log
+
+# Misc
+*.bak
+*.swp
+
+# Ignore your "ignore" folder
+ignore/
+.cache*
